@@ -1,0 +1,26 @@
+{
+  "title": "ServerWrapped Discord Peak-Hours Reference Benchmarks (2027)",
+  "id": "2space/serverwrapped-discord-benchmarks-2027",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Editorial reference benchmark of peak Discord community activity windows in UTC (Nov & Dec 2026 editions).",
+  "description": "Zero-cookie open reference dataset from ServerWrapped.com containing 20 ranked Discord community activity windows across the November 2026 and December 2026 editions (top slot index 100: Sunday 9:00 PM UTC in December 2026 and Sunday 8:30 PM UTC in November 2026). Explicitly labeled as editorial_reference_benchmark in the source_type column. Published under CC-BY 4.0 at https://serverwrapped.com/benchmarks.",
+  "keywords": [
+    "discord",
+    "community",
+    "peak-hours",
+    "benchmarks",
+    "engagement",
+    "serverwrapped",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "path": "discord-peak-hours-benchmark.csv",
+      "description": "20 ranked UTC activity windows with edition, edition_label, rank, window_utc, activity_index, signal_label, context_note, and source_type."
+    }
+  ]
+}

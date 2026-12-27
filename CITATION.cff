@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset in articles, community guides, or research, please cite it as below."
+title: "ServerWrapped Discord Peak-Hours Reference Benchmarks (2027)"
+type: dataset
+authors:
+  - name: "2Space / ServerWrapped.com"
+    website: "https://serverwrapped.com/"
+version: "2027.1.0"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+url: "https://serverwrapped.com/benchmarks"
+abstract: "Editorial reference benchmark of 20 ranked Discord community activity windows in UTC across November 2026 and December 2026 editions (source_type: editorial_reference_benchmark)."
+keywords:
+  - discord
+  - community
+  - benchmarks
+  - peak-hours
+  - serverwrapped
